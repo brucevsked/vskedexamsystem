@@ -14,3 +14,22 @@ html5
 css3
 javascript
 
+## modules
+user
+role
+permission
+
+exam paper library  
+exam paper  
+exam question type  
+exam question type section  
+exam question answer  
+
+user paper  
+user question type  
+user question type section  
+user question answer  
+user question right answer  
+
+
+
